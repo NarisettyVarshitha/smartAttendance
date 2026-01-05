@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Report</title>
+</head>
+<body>
+    <h2>Attendance</h2>
+    <p>{{ time }}</p>
+
+    <table border="1">
+        <tr>
+            <th>Student</th>
+            <th>Status</th>
+        </tr>
+        {% for student, status in attendance.items() %}
+        <tr>
+            <td>{{ student }}</td>
+            <td>{{ status }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
